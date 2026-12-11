@@ -1,0 +1,13 @@
+{
+  "name": "EduFlo",
+  "short_name": "EduFlo",
+  "description": "Attendance, marks and student growth",
+  "start_url": "/app",
+  "display": "standalone",
+  "background_color": "#f0f2fb",
+  "theme_color": "#232a66",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
